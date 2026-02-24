@@ -1,0 +1,29 @@
+:root {
+  --white: #FBFBFB;
+  --light-gray: #F7F7F7;
+  --green: #227D53;
+  --dark-green: #06221B;
+  --text-gray: #888888;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  background-color: var(--white);
+  font-size: 62.5%;
+  font-family: "Onest", sans-serif;
+}
+
+
+
+
+
+
+
+
+
+

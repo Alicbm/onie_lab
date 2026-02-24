@@ -1,0 +1,139 @@
+.descriptionDashboard {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 100px;
+  margin: 0 auto;
+}
+
+.descriptionDashboard-title {
+  font-size: 3rem;
+  color: var(--green);
+}
+
+.descriptionDashboard-description {
+  font-size: 1.4rem;
+  color: var(--text-gray);
+  line-height: 2.4rem;
+  text-align: justify;
+  margin-bottom: 10px;
+}
+
+.descriptionDashboard-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.descriptionDashboard-buttons button {
+  min-width: 120px;
+  font-size: 1.6rem;
+  display: flex;
+  justify-content: center;
+  color: var(--text-gray);
+  border: 1px solid var(--text-gray);
+  padding: 10px 20px;
+  border-radius: 20px;
+
+  cursor: pointer;
+  transition: background 0.5s ease, transform 0.3s ease;
+}
+
+.descriptionDashboard-buttons button:hover {
+  background-color: var(--green);
+  color: var(--white);
+  transform: scale(1.05);
+}
+
+.descriptionDashboard-buttons button.active {
+  color: var(--white);
+  background-color: var(--green);
+}
+
+.descriptionDashboard-dashboard {
+  overflow-x: scroll;
+  border-radius: 20px;
+}
+
+.descriptionDashboard-dashboard iframe {
+  min-width: 600px;
+  height: 400px;
+  border-radius: 20px;
+}
+
+@media(min-width: 600px) {
+  .descriptionDashboard {
+    padding-top: 120px;
+  }
+
+  .descriptionDashboard-title {
+    font-size: 3.6rem;
+  }
+
+  .descriptionDashboard-description {
+    font-size: 1.6rem;
+    max-width: 95%;
+    line-height: 2.8rem;
+    margin-bottom: 15px;
+  }
+
+  .descriptionDashboard-buttons button {
+    min-width: 140px;
+    font-size: 1.6rem;
+  }
+
+  .descriptionDashboard-dashboard iframe {
+    width: 100%;
+    min-height: 400px;
+  }
+}
+
+@media(min-width: 760px) {
+  .descriptionDashboard {
+    padding-top: 140px;
+  }
+
+  .descriptionDashboard-dashboard iframe {
+    width: 100%;
+    min-height: 400px;
+  }
+
+  .descriptionDashboard-dashboard iframe {
+    min-height: 500px;
+  }
+}
+
+@media(min-width: 900px) {
+  .descriptionDashboard {
+    width: 95%;
+    padding-top: 80px;
+  }
+
+  .descriptionDashboard-dashboard iframe {
+    min-height: 400px;
+  }
+}
+
+@media(min-width: 1000px) {
+  .descriptionDashboard-title {
+    font-size: 4rem;
+    margin-bottom: 10px;
+  }
+
+  .descriptionDashboard-description {
+    font-size: 1.8rem;
+    max-width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .descriptionDashboard-dashboard iframe {
+    min-height: 500px;
+  }
+}
+
+@media(min-width: 1200px) {
+  .descriptionDashboard-dashboard iframe {
+    min-height: 580px;
+  }
+}

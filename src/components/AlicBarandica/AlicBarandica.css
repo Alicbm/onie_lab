@@ -1,0 +1,161 @@
+.AlicBarandica {
+  position: fixed;
+  top: 80px;
+  right: 10px;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--light-gray);
+  border-radius: 10px;
+  padding: 10px 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+
+  transform-origin: top right;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease,
+    visibility 0s linear 0.25s;
+}
+
+/* Estado visible */
+.AlicBarandica.active {
+  transform: scale(1);
+  opacity: 1;
+  visibility: visible;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease,
+    visibility 0s linear 0s;
+}
+
+/* Estado oculto */
+.AlicBarandica.inactive {
+  transform: scale(0.5);
+  opacity: 0;
+  visibility: hidden;
+}
+
+.AlicBarandica-name {
+  font-size: 2rem;
+  color: var(--green);
+}
+
+.AlicBarandica-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  padding: 5px;
+  border: 2px solid var(--green);
+}
+
+.AlicBarandica-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.AlicBarandica-image img:hover {
+  transform: scale(1.2);
+}
+
+.AlicBarandica-description {
+  font-size: 1.4rem;
+  text-align: center;
+  color: var(--text-gray);
+  margin-bottom: 5px;
+}
+
+.AlicBarandica-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.AlicBarandica-options__item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: var(--white);
+  border-radius: 10px;
+  text-decoration: none;
+  padding: 5px 10px;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+}
+
+.AlicBarandica-options__item:hover {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.AlicBarandica-options__item span {
+  font-size: 2rem;
+  color: var(--green);
+}
+
+.AlicBarandica-options__item span img {
+  width: 20px;
+}
+
+.AlicBarandica-options__item p {
+  font-size: 1rem;
+  color: var(--text-gray);
+}
+
+@media(min-width: 760px) {
+  .AlicBarandica {
+    position: fixed;
+    top: 100px;
+    right: 20px;
+  }
+}
+
+@media(min-width: 900px) {
+  .AlicBarandica {
+    position: fixed;
+    top: 100px;
+    right: 0px;
+    right: 1%;
+  }
+}
+
+@media(min-width: 1000px) {
+  .AlicBarandica {
+    top: 115px;
+  }
+}
+
+@media(min-width: 1200px) {
+  .AlicBarandica {
+    right: 3%;
+  }
+}
+
+@media(min-width: 1300px) {
+  .AlicBarandica {
+    right: 7%;
+  }
+}
+
+@media(min-width: 1400px) {
+  .AlicBarandica {
+    right: 10%;
+  }
+}
+
+@media(min-width: 1500px) {
+  .AlicBarandica {
+    right: 12%;
+  }
+}
+
+@media(min-width: 1650px) {
+  .AlicBarandica {
+    right: 15%;
+  }
+}

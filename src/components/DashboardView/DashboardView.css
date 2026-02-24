@@ -1,0 +1,13 @@
+@media(min-width: 900px) {
+  .dashboardView {
+  position: relative;
+  max-width: 1200px;
+  display: flex;
+  gap: 20px;
+  margin: 0 auto;
+}
+
+.dashboardView-content {
+  position: relative;
+}
+}
